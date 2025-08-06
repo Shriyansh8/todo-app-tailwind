@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+  .animate-fadeIn {
+    animation: fadeIn 0.3s ease-in;
+  }
+  .animate-fadeOut {
+    animation: fadeOut 0.3s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes fadeOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.95); }
+  }
+</style>
+
+</head>
+<body class="bg-gradient-to-r from-indigo-200 via-purple-200 to-pink-200 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-xl rounded-2xl p-8 w-full max-w-md transition duration-300 ease-in-out">
+    <h1 class="text-3xl font-bold mb-6 text-center text-indigo-700 animate-bounce">🌟 To-Do List</h1>
+
+    <div class="flex gap-2 mb-6">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a task"
+        class="flex-1 px-4 py-2 rounded-lg border border-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+      />
+      <button
+        id="addBtn"
+        class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition duration-300"
+      >
+        Add
+      </button>
+    </div>
+
+    <ul id="taskList" class="space-y-2">
+      <!-- Tasks will appear here -->
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
